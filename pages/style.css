@@ -181,17 +181,20 @@ nav ul a:hover {
     line-height: 1.7;
 }
 .game-container {
-    display: flex;
-    justify-content: space-around;
-    gap: 25px;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(3, 280px);
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
 }
 .game-card {
     background-color: #1C2030;
-    width: 250px;
-    padding: 20px;
-    border-radius: 8px;
+    width: 280px;
+    box-sizing: border-box;
+    padding: 15px;
+    border-radius: 10px;
     text-align: center;
+    transition: 0.3s;
 }
 .game-card img {
     width: 100%;
@@ -407,4 +410,167 @@ footer a:hover{
 }
 .genre-title {
     text-align: center;
+}
+
+/*for the pop-up that i am trying*/
+
+
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+
+.modal-box {
+    background-color: #1C2030;
+    color: white;
+    width: 400px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    position: relative;
+}
+
+.modal-box img {
+    width: 200px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.close-btn {
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+}
+
+.close-btn:hover {
+    color: #00E5FF;
+}
+
+
+.modal-overlay:target {
+    display: flex;
+}
+.modal-overlay {
+    grid-column: 1 / -1;
+}
+.modal-box p {
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 7px 0;
+}
+
+.modal-box hr {
+    border: 1px solid #34394D;
+    margin: 12px 0;
+}
+
+.modal-box h2 {
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.modal-box h3 {
+    font-size: 17px;
+    margin: 8px 0;
+}
+.login-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+    font-size: 13px;
+}
+.login-options label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.login-page {
+    background-color: #10121C;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 30px;
+}
+.login-form {
+    background-color: #1C2030;
+    width: 350px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.login-page h1 {
+    color: #00E5FF;
+    font-size: 35px;
+}
+
+.login-page h2 {
+    color: white;
+    margin-top: 30px;
+}
+
+.login-page p {
+    color: #B8C0D0;
+}
+.terms-page {
+    background-color: #10121C;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+.terms-page h1 {
+    color: #00E5FF;
+    text-align: center;
+    font-size: 35px;
+}
+
+.terms-page h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 25px;
+}
+.terms-page p {
+    max-width: 1100px;
+    margin: 15px auto;
+    line-height: 1.6;
+    color: #B8C0D0;
+}
+.terms-page h3 {
+    color: #00E5FF;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+.terms-page a {
+    color: #00E5FF;
+    text-decoration: none;
+}
+
+.terms-page a:hover {
+    color: #A855F7;
+    text-decoration: underline;
+}
+.terms-page footer {
+    background-color: #080A10;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    border-top: 1px solid #34394D;
 }
