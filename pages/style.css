@@ -574,3 +574,46 @@ footer a:hover{
     margin-top: 40px;
     border-top: 1px solid #34394D;
 }
+.game-detail {
+    background-color: #1C2030;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin: 20px;
+}
+
+.game-detail h2 {
+    color: #00E5FF;
+}
+
+.game-detail img {
+    width: 500px;
+}
+
+.game-info {
+    background-color: #1C2030;
+    color: white;
+    padding: 20px;
+    margin: 20px;
+}
+
+.page-buttons {
+    text-align: center;
+}
+
+.page-buttons a {
+    color: #00E5FF;
+    text-decoration: none;
+    margin: 15px;
+}
+
+.page-buttons a:hover {
+    color: #A855F7;
+}
+
+footer {
+    background-color: #080A10;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
